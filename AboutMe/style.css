@@ -1,0 +1,45 @@
+html{
+    height: 100%;
+    margin: 0;
+}
+
+body{
+    background-color: rgb(35, 101, 176);
+    font-family: "Times New Roman";
+    color: lightblue;
+    font-size: 20px;
+
+    display: flex;
+    flex-direction: column; /* stack header, main, footer vertically */
+    min-height: 100vh; 
+}
+
+main{
+    flex: 1;                /* this pushes the footer down */
+}
+
+footer{
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    position: relative;
+}
+
+img{
+    width: 300px;    /* sets width */
+    height: auto;    /* keeps aspect ratio */
+}
+
+table {
+    border-collapse: collapse;  /* removes double borders */
+    width: 80%;                 /* table width */
+    margin: 20px auto;           /* center the table */
+    text-align: center;
+}
+
+th, td {
+    font-size: 25px;
+    border: 1px solid #333;
+    padding: 10px;
+}
+
