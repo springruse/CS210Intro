@@ -1,0 +1,112 @@
+html {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-image: url('space.jpg');
+    background-size: cover;      
+    background-position: center;
+    background-color: #7464E8;
+    font-family: "Tahoma", serif;
+    color: #BB94EB;
+    font-size: 20px;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+main, header {
+    background-color: rgba(0,0,0,0.5);
+    width: 90%;
+    margin: 0 auto;
+    flex: 1;
+    padding: 20px; /* added padding for spacing */
+}
+
+header {
+    text-align: center; /* header stays centered */
+}
+
+footer {
+    color: white;
+    text-align: right; /* footer aligned right */
+    padding: 15px 0;
+    position: relative;
+}
+
+/* Paragraphs: left-aligned by default */
+p {
+    text-align: left;
+    margin: 20px 0;
+}
+
+/* Optional classes to override alignment */
+p.center {
+    text-align: center;
+}
+
+p.right {
+    text-align: right;
+}
+
+/* Links */
+a {
+    color: #FFDD57;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #FFD700;
+    text-decoration: underline;
+}
+
+/* Lists */
+ul, li {
+    margin: 10px 0;
+    padding: 0;
+    list-style-position: inside;
+}
+
+h1{
+    font-size: 60px;
+}
+
+h2{
+    font-size: 45px;
+}
+
+/* Tables */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+th, td {
+    font-size: 25px;
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+/* Images */
+img {
+    background-color: #BB94EB;
+    width: 300px;
+    height: auto;
+    display: block;      /* allows margin auto centering */
+    margin: 0 auto;      /* centers by default */
+}
+
+/* Optional classes for floating images */
+img.left {
+    float: left;
+    margin-right: 20px;
+}
+
+img.right {
+    float: right;
+    margin-left: 20px;
+}
