@@ -38,6 +38,7 @@ footer {
 
 /* Paragraphs: left-aligned by default */
 p {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     text-align: left;
     margin: 20px 0;
 }
@@ -93,6 +94,7 @@ th, td {
 
 /* Images */
 img {
+    border: 5px solid #FFDD57;
     background-color: #BB94EB;
     width: 300px;
     height: auto;
